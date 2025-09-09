@@ -1,0 +1,65 @@
+body {
+    margin: 1px;
+}
+/* Cabezote */
+header {
+  
+    font-size: 150%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header h2 {
+    margin: 0px;
+    padding: 10px;
+    text-align: center;
+     background-color: gray;
+}
+
+.menu_hor {
+   
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+.menu_hor li{
+  
+    float: left;
+}
+.menu_hor li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 15px 15px;
+    text-decoration: none;
+}
+.menu_hor li a:hover,
+.menu_hor li a:active,
+.menu_hor li a.active {
+    background-color: #ccc; 
+    color: black;
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 20px; /* espacio entre cards */
+  max-width: 1100px;
+  margin: 40px auto; /* centrado */
+  padding: 0 20px;
+}
+
+/* Ajuste de cada card */
+.productos .card {
+  width: 100%;  /* que se adapte al grid */
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.productos .card:hover {
+  transform: scale(1.03);
+}
